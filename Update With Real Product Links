@@ -1,0 +1,19 @@
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-8">
+  <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
+    <h2 class="text-2xl font-bold text-white mb-2">Productivity Master-Sheet</h2>
+    <p class="text-zinc-400 mb-4">$19.99</p>
+    <a href="https://reilchad.gumroad.com/l/gbbofq" target="_blank" class="block bg-emerald-500 hover:bg-emerald-600 text-black font-bold py-4 rounded-xl text-center">I want this!</a>
+  </div>
+
+  <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
+    <h2 class="text-2xl font-bold text-white mb-2">AI Business Autopilot</h2>
+    <p class="text-zinc-400 mb-4">$27</p>
+    <a href="https://reilchad.gumroad.com/l/ekyeei" target="_blank" class="block bg-emerald-500 hover:bg-emerald-600 text-black font-bold py-4 rounded-xl text-center">I want this!</a>
+  </div>
+
+  <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
+    <h2 class="text-2xl font-bold text-white mb-2">365 Days of Social Media</h2>
+    <p class="text-zinc-400 mb-4">$19.99</p>
+    <a href="https://reilchad.gumroad.com/l/three" target="_blank" class="block bg-emerald-500 hover:bg-emerald-600 text-black font-bold py-4 rounded-xl text-center">I want this!</a>
+  </div>
+</div>
